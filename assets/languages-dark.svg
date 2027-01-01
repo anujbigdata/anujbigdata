@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="96" viewBox="0 0 540 96" role="img" aria-label="Most used languages across public and private repositories">
+  <style>
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #8B949E;
+    }
+    .lang {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #E6EDF3;
+    }
+    .pct {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+      fill: #8B949E;
+    }
+    .muted {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      fill: #8B949E;
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="539" height="95" rx="6" fill="none" stroke="#30363D" />
+  <text x="20" y="25" class="subtitle">Aggregated across public &amp; private repositories</text>
+  <rect x="20" y="40" width="500" height="8" rx="4" fill="#21262D" />
+  <text x="20" y="72" class="muted">Language stats sync automatically via GitHub Actions.</text>
+</svg>
