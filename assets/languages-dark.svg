@@ -34,37 +34,37 @@
   </defs>
   <rect x="20" y="40" width="500" height="8" rx="4" fill="#21262D" />
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="40" width="250.51" height="8" fill="#dea584" />
-    <rect x="270.51" y="40" width="109.38" height="8" fill="#f1e05a" />
-    <rect x="379.89" y="40" width="49.02" height="8" fill="#A97BFF" />
-    <rect x="428.91" y="40" width="35.58" height="8" fill="#fcb32c" />
-    <rect x="464.49" y="40" width="32.00" height="8" fill="#3178c6" />
-    <rect x="496.49" y="40" width="8.36" height="8" fill="#ff5a03" />
-    <rect x="504.85" y="40" width="5.63" height="8" fill="#663399" />
-    <rect x="510.48" y="40" width="9.52" height="8" fill="#6E7681" />
+    <rect x="20.00" y="40" width="233.69" height="8" fill="#dea584" />
+    <rect x="253.69" y="40" width="105.00" height="8" fill="#f1e05a" />
+    <rect x="358.69" y="40" width="46.14" height="8" fill="#A97BFF" />
+    <rect x="404.83" y="40" width="33.19" height="8" fill="#fcb32c" />
+    <rect x="438.02" y="40" width="29.85" height="8" fill="#3178c6" />
+    <rect x="467.87" y="40" width="23.25" height="8" fill="#e34c26" />
+    <rect x="491.12" y="40" width="11.71" height="8" fill="#3572A5" />
+    <rect x="502.83" y="40" width="17.17" height="8" fill="#6E7681" />
   </g>
   <circle cx="25" cy="70" r="4.5" fill="#dea584" stroke="#30363D" stroke-width="0.6" />
   <text x="36" y="74" class="lang">Rust</text>
-  <text x="256" y="74" text-anchor="end" class="pct">50.1%</text>
+  <text x="256" y="74" text-anchor="end" class="pct">46.7%</text>
   <circle cx="289" cy="70" r="4.5" fill="#f1e05a" stroke="#30363D" stroke-width="0.6" />
   <text x="300" y="74" class="lang">JavaScript</text>
-  <text x="520" y="74" text-anchor="end" class="pct">21.9%</text>
+  <text x="520" y="74" text-anchor="end" class="pct">21.0%</text>
   <circle cx="25" cy="94" r="4.5" fill="#A97BFF" stroke="#30363D" stroke-width="0.6" />
   <text x="36" y="98" class="lang">Kotlin</text>
-  <text x="256" y="98" text-anchor="end" class="pct">9.8%</text>
+  <text x="256" y="98" text-anchor="end" class="pct">9.2%</text>
   <circle cx="289" cy="94" r="4.5" fill="#fcb32c" stroke="#30363D" stroke-width="0.6" />
   <text x="300" y="98" class="lang">MDX</text>
-  <text x="520" y="98" text-anchor="end" class="pct">7.1%</text>
+  <text x="520" y="98" text-anchor="end" class="pct">6.6%</text>
   <circle cx="25" cy="118" r="4.5" fill="#3178c6" stroke="#30363D" stroke-width="0.6" />
   <text x="36" y="122" class="lang">TypeScript</text>
-  <text x="256" y="122" text-anchor="end" class="pct">6.4%</text>
-  <circle cx="289" cy="118" r="4.5" fill="#ff5a03" stroke="#30363D" stroke-width="0.6" />
-  <text x="300" y="122" class="lang">Astro</text>
-  <text x="520" y="122" text-anchor="end" class="pct">1.7%</text>
-  <circle cx="25" cy="142" r="4.5" fill="#663399" stroke="#30363D" stroke-width="0.6" />
-  <text x="36" y="146" class="lang">CSS</text>
-  <text x="256" y="146" text-anchor="end" class="pct">1.1%</text>
+  <text x="256" y="122" text-anchor="end" class="pct">6.0%</text>
+  <circle cx="289" cy="118" r="4.5" fill="#e34c26" stroke="#30363D" stroke-width="0.6" />
+  <text x="300" y="122" class="lang">HTML</text>
+  <text x="520" y="122" text-anchor="end" class="pct">4.7%</text>
+  <circle cx="25" cy="142" r="4.5" fill="#3572A5" stroke="#30363D" stroke-width="0.6" />
+  <text x="36" y="146" class="lang">Python</text>
+  <text x="256" y="146" text-anchor="end" class="pct">2.3%</text>
   <circle cx="289" cy="142" r="4.5" fill="#6E7681" stroke="#30363D" stroke-width="0.6" />
   <text x="300" y="146" class="lang">Other</text>
-  <text x="520" y="146" text-anchor="end" class="pct">1.9%</text>
+  <text x="520" y="146" text-anchor="end" class="pct">3.4%</text>
 </svg>
